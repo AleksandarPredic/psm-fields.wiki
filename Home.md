@@ -8,6 +8,6 @@ Pages:
 * [Installation](https://github.com/AleksandarPredic/psm-fields/wiki/Installation)
 * [Usage](https://github.com/AleksandarPredic/psm-fields/wiki/Usage)
 * [Available fields](https://github.com/AleksandarPredic/psm-fields/wiki/Available-fields)
-* Action and filter hooks
+* [Action and filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-and-filter-hooks)
     * [Action hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-hooks)
     * [Filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Filter-hooks)

@@ -14,4 +14,4 @@ Pages:
 * [Library development (Adding new field)](https://github.com/AleksandarPredic/psm-fields/wiki/Library-development-(Adding-new-field))
 
 Example preview:
-![Example preview](example/example-metabox.jpg)
+![Example preview](https://github.com/AleksandarPredic/psm-fields/blob/master/example/example-metabox.jpg)

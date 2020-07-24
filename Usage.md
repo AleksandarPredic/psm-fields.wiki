@@ -11,7 +11,7 @@ class from this library. The IDE will prompt you to create `init` method where y
 metabox and all the needed fields.
 
 For the reference, please see the example 
-[ExampleMetaboxController]() 
+[ExampleMetaboxController](https://github.com/AleksandarPredic/psm-fields/blob/master/example/ExampleMetaboxController.php) 
 class file in this library. You can also copy the example to your child theme and edit the file.
 
 #### Call the created `init` method

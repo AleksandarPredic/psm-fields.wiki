@@ -5,5 +5,9 @@ Welcome to the psm-fields wiki!
 It is created as a library, so it can easily be dropped into any of your projects.
 
 Pages:
-[Installation](https://github.com/AleksandarPredic/psm-fields/wiki/Installation)
-[Usage](https://github.com/AleksandarPredic/psm-fields/wiki/Usage)
+* [Installation](https://github.com/AleksandarPredic/psm-fields/wiki/Installation)
+* [Usage](https://github.com/AleksandarPredic/psm-fields/wiki/Usage)
+* [Available fields](https://github.com/AleksandarPredic/psm-fields/wiki/Available-fields)
+* Action and filter hooks
+    * [Action hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-hooks)
+    * [Filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Filter-hooks)

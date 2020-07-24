@@ -12,3 +12,6 @@ Pages:
     * [Action hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-hooks)
     * [Filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Filter-hooks)
 * [Library development (Adding new field)](https://github.com/AleksandarPredic/psm-fields/wiki/Library-development-(Adding-new-field))
+
+Example preview:
+![Example preview](https://github.com/AleksandarPredic/psm-fields/blob/master/example/example-metabox.jpg)

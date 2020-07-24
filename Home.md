@@ -11,3 +11,4 @@ Pages:
 * [Action and filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-and-filter-hooks)
     * [Action hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Action-hooks)
     * [Filter hooks](https://github.com/AleksandarPredic/psm-fields/wiki/Filter-hooks)
+* [Library development](https://github.com/AleksandarPredic/psm-fields/wiki/Library-development)

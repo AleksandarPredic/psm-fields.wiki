@@ -62,7 +62,8 @@ We can select only one select value. This is not multiselect field.
  * Add select field with single selected value
  * @param string $name Select field name
  * @param string $title Select field title
- * @param array $options Array of options in format [value => text, value2 => text2]. The key will always be converted to string
+ * @param array $options Array of options in format [value => text, value2 => text2]. 
+ *                       The key will always be converted to string
  * @param string $description Field description
  * @return $this
  */
